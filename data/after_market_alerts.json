@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-26T19:45:01.029081+00:00",
+  "generatedAt": "2026-11-29T18:48:57.592531+00:00",
   "marketAsOf": "2026-11-26",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-11-25",
-  "dataAgeCalendarDays": 0,
+  "dataAgeCalendarDays": 3,
   "headline": "4 Daily Plan candidates · 3 new/change alerts · 2 warnings",
   "summary": {
     "total": 10,
