@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:48:54.081159+00:00",
+  "generatedAt": "2026-11-30T23:31:26.666351+00:00",
   "ruleVersion": "support-pullback-v0.1.0",
   "entries": [
     {
@@ -727,6 +727,85 @@
           "stop": 312.74,
           "target1": 360.31,
           "target2": 379.34
+        }
+      ]
+    },
+    {
+      "marketAsOf": "2026-11-30",
+      "generatedAt": "2026-11-30T23:31:26.666351+00:00",
+      "ruleVersion": "support-pullback-v0.1.0",
+      "candidateSymbols": [
+        "SCB",
+        "UPPER",
+        "RHPL",
+        "SHIVM",
+        "RHGCL",
+        "KBL",
+        "CHCL"
+      ],
+      "candidates": [
+        {
+          "symbol": "SCB",
+          "close": 646.0,
+          "entryLow": 644.0,
+          "entryHigh": 648.7,
+          "stop": 635.9,
+          "target1": 662.03,
+          "target2": 672.48
+        },
+        {
+          "symbol": "UPPER",
+          "close": 189.2,
+          "entryLow": 188.3,
+          "entryHigh": 190.09,
+          "stop": 185.63,
+          "target1": 194.54,
+          "target2": 198.11
+        },
+        {
+          "symbol": "RHPL",
+          "close": 162.7,
+          "entryLow": 161.3,
+          "entryHigh": 163.9,
+          "stop": 157.71,
+          "target1": 169.94,
+          "target2": 174.83
+        },
+        {
+          "symbol": "SHIVM",
+          "close": 663.0,
+          "entryLow": 656.52,
+          "entryHigh": 666.24,
+          "stop": 646.8,
+          "target1": 683.25,
+          "target2": 697.83
+        },
+        {
+          "symbol": "RHGCL",
+          "close": 257.0,
+          "entryLow": 252.65,
+          "entryHigh": 259.18,
+          "stop": 246.12,
+          "target1": 270.59,
+          "target2": 280.38
+        },
+        {
+          "symbol": "KBL",
+          "close": 232.4,
+          "entryLow": 229.16,
+          "entryHigh": 234.02,
+          "stop": 222.38,
+          "target1": 245.41,
+          "target2": 254.62
+        },
+        {
+          "symbol": "CHCL",
+          "close": 329.8,
+          "entryLow": 325.56,
+          "entryHigh": 331.92,
+          "stop": 312.88,
+          "target1": 352.53,
+          "target2": 368.39
         }
       ]
     }
