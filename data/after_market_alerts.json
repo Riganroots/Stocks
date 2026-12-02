@@ -1,21 +1,33 @@
 {
-  "generatedAt": "2026-11-30T23:31:29.188523+00:00",
+  "generatedAt": "2026-12-02T08:09:44.709343+00:00",
   "marketAsOf": "2026-11-30",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-11-26",
-  "dataAgeCalendarDays": 0,
-  "headline": "7 Daily Plan candidates · 3 new/change alerts · 0 warnings",
+  "dataAgeCalendarDays": 2,
+  "headline": "7 Daily Plan candidates · 4 new/change alerts · 0 warnings",
   "summary": {
-    "total": 14,
-    "actionable": 10,
+    "total": 15,
+    "actionable": 11,
     "danger": 0,
     "warn": 0,
-    "info": 10,
+    "info": 11,
     "good": 0,
     "continuing": 4,
-    "changes": 3
+    "changes": 4
   },
   "alerts": [
+    {
+      "id": "2026-11-30-announcement_new-market-new-sourced-market-announcement",
+      "kind": "announcement_new",
+      "severity": "info",
+      "title": "New sourced market announcement",
+      "message": "सामूहिक लगानी कोष व्यवस्थापकलाई सामूहिक लगानी कोष निर्देशिका, २०६९ को व्यवस्था विपरित योजनामा खर्च लेखाङ्कन गरेको क्रेडिट रेटिङ्ग शुल्क योजनामा फिर्ता गर्न आदेश दिइएको तथा सचेत गराइएको सम्बन्धमा ।",
+      "marketAsOf": "2026-11-30",
+      "publishedAt": "2026-12-01",
+      "fetchedAt": "2026-12-02T08:09:41.132425+00:00",
+      "source": "Securities Board of Nepal (SEBON)",
+      "sourceUrl": "https://sebon.gov.np/news/सामूहिक-लगानी-कोष-व्यवस्थापकलार्इ-सामूहिक-लगानी-कोष-निर्देशिका-२०६९-को-व्यवस्था-विपरित-योजनामा-खर्च-लेखाङ्कन-गरेको-क्रेडिट-रेटिङ्ग-शुल्क-योजनामा-फिर्ता-गर्न-आदेश-दिइएको-तथा-सचेत-गराइएको-सम्बन्धमा-।"
+    },
     {
       "id": "2026-11-30-price_level-CHCL-chcl-entry-range",
       "kind": "price_level",
