@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:48:51.838209+00:00",
+  "generatedAt": "2026-12-07T23:56:24.506154+00:00",
   "ruleVersion": "support-pullback-v0.1.0",
   "entries": [
     {
@@ -811,7 +811,7 @@
     },
     {
       "marketAsOf": "2026-12-04",
-      "generatedAt": "2026-12-06T18:48:51.838209+00:00",
+      "generatedAt": "2026-12-07T23:56:24.506154+00:00",
       "ruleVersion": "support-pullback-v0.1.0",
       "candidateSymbols": [
         "SCB",
