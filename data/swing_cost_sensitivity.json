@@ -6,82 +6,82 @@
     {
       "slippageBpsPerSide": 0,
       "allScanner": {
-        "trades": 279,
-        "netWinRatePct": 44.44,
-        "netAvgR": -0.047,
-        "netProfitFactorR": 0.877
+        "trades": 280,
+        "netWinRatePct": 43.57,
+        "netAvgR": -0.068,
+        "netProfitFactorR": 0.826
       },
       "dailyGateAll": {
-        "trades": 96,
-        "netWinRatePct": 52.08,
-        "netAvgR": 0.049,
-        "netProfitFactorR": 1.128
+        "trades": 105,
+        "netWinRatePct": 52.38,
+        "netAvgR": 0.039,
+        "netProfitFactorR": 1.097
       },
       "dailyGateDevelopment": {
-        "trades": 56,
-        "netWinRatePct": 55.36,
-        "netAvgR": 0.163,
-        "netProfitFactorR": 1.541
+        "trades": 65,
+        "netWinRatePct": 55.38,
+        "netAvgR": 0.164,
+        "netProfitFactorR": 1.519
       },
       "dailyGateLaterPeriod": {
         "trades": 40,
         "netWinRatePct": 47.5,
-        "netAvgR": -0.112,
-        "netProfitFactorR": 0.774
+        "netAvgR": -0.164,
+        "netProfitFactorR": 0.699
       }
     },
     {
       "slippageBpsPerSide": 10,
       "allScanner": {
-        "trades": 279,
-        "netWinRatePct": 42.65,
-        "netAvgR": -0.09,
-        "netProfitFactorR": 0.777
+        "trades": 280,
+        "netWinRatePct": 41.07,
+        "netAvgR": -0.113,
+        "netProfitFactorR": 0.731
       },
       "dailyGateAll": {
-        "trades": 96,
-        "netWinRatePct": 52.08,
-        "netAvgR": -0.006,
-        "netProfitFactorR": 0.985
+        "trades": 105,
+        "netWinRatePct": 51.43,
+        "netAvgR": -0.017,
+        "netProfitFactorR": 0.961
       },
       "dailyGateDevelopment": {
-        "trades": 56,
-        "netWinRatePct": 55.36,
-        "netAvgR": 0.11,
-        "netProfitFactorR": 1.336
+        "trades": 65,
+        "netWinRatePct": 53.85,
+        "netAvgR": 0.109,
+        "netProfitFactorR": 1.319
       },
       "dailyGateLaterPeriod": {
         "trades": 40,
         "netWinRatePct": 47.5,
-        "netAvgR": -0.169,
-        "netProfitFactorR": 0.679
+        "netAvgR": -0.221,
+        "netProfitFactorR": 0.617
       }
     },
     {
       "slippageBpsPerSide": 25,
       "allScanner": {
-        "trades": 279,
-        "netWinRatePct": 40.86,
-        "netAvgR": -0.155,
-        "netProfitFactorR": 0.648
+        "trades": 280,
+        "netWinRatePct": 39.64,
+        "netAvgR": -0.179,
+        "netProfitFactorR": 0.607
       },
       "dailyGateAll": {
-        "trades": 96,
-        "netWinRatePct": 52.08,
-        "netAvgR": -0.089,
-        "netProfitFactorR": 0.803
+        "trades": 105,
+        "netWinRatePct": 51.43,
+        "netAvgR": -0.101,
+        "netProfitFactorR": 0.786
       },
       "dailyGateDevelopment": {
-        "trades": 56,
-        "netWinRatePct": 55.36,
-        "netAvgR": 0.029,
-        "netProfitFactorR": 1.081
+        "trades": 65,
+        "netWinRatePct": 53.85,
+        "netAvgR": 0.026,
+        "netProfitFactorR": 1.068
       },
       "dailyGateLaterPeriod": {
         "trades": 40,
         "netWinRatePct": 47.5,
-        "netAvgR": -0.254,
-        "netProfitFactorR": 0.556
+        "netAvgR": -0.307,
+        "netProfitFactorR": 0.509
       }
     }
   ]
