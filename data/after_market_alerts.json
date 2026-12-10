@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T21:59:47.785641+00:00",
+  "generatedAt": "2026-12-10T01:01:22.359053+00:00",
   "marketAsOf": "2026-12-08",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-12-04",
-  "dataAgeCalendarDays": 0,
+  "dataAgeCalendarDays": 2,
   "headline": "9 Daily Plan candidates · 3 new/change alerts · 1 warnings",
   "summary": {
     "total": 20,
@@ -37,7 +37,7 @@
       "message": "नेपालमा एक्सचेन्ज ट्रेडेड फण्ड (इटिएफ) नियमनसम्बन्धी अवधारणापत्र, २०८३ तयार ।",
       "marketAsOf": "2026-12-08",
       "publishedAt": "2026-12-08",
-      "fetchedAt": "2026-12-08T21:59:45.179771+00:00",
+      "fetchedAt": "2026-12-10T01:01:19.603816+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/नेपालमा-एक्सचेन्ज-ट्रेडेड-फण्ड-इटिएफ-नियमनसम्बन्धी-अवधारणापत्र-२०८३-तयार-।"
     },
