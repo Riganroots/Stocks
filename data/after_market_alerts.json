@@ -1,21 +1,30 @@
 {
-  "generatedAt": "2026-12-11T03:42:49.116578+00:00",
+  "generatedAt": "2026-12-14T02:06:18.932295+00:00",
   "marketAsOf": "2026-12-08",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-12-04",
-  "dataAgeCalendarDays": 3,
-  "headline": "9 Daily Plan candidates · 3 new/change alerts · 1 warnings",
+  "dataAgeCalendarDays": 6,
+  "headline": "9 Daily Plan candidates · 4 new/change alerts · 2 warnings",
   "summary": {
-    "total": 20,
-    "actionable": 12,
-    "danger": 0,
+    "total": 22,
+    "actionable": 14,
+    "danger": 1,
     "warn": 1,
-    "info": 11,
+    "info": 12,
     "good": 0,
     "continuing": 8,
-    "changes": 3
+    "changes": 4
   },
   "alerts": [
+    {
+      "id": "2026-12-08-data_stale-market-market-data-may-be-stale",
+      "kind": "data_stale",
+      "severity": "danger",
+      "title": "Market data may be stale",
+      "message": "Latest stored market session is 2026-12-08, 6 calendar days old. Weekend/holiday context should be checked before acting.",
+      "marketAsOf": "2026-12-08",
+      "ageCalendarDays": 6
+    },
     {
       "id": "2026-12-08-candidate_removed-API-api-no-longer-matches-daily-plan",
       "kind": "candidate_removed",
@@ -34,10 +43,22 @@
       "kind": "announcement_new",
       "severity": "info",
       "title": "New sourced market announcement",
+      "message": "प्राथमिक पुँजी बजारमा बजारमुखी मूल्य प्रणालीमा आधारित सार्वजनिक निष्काशन व्यवस्थापन तथा सञ्चालनका लागि नीति सार्वजनिक गरिएको सम्बन्धमा।(मिति २०८३।०८।२५)",
+      "marketAsOf": "2026-12-08",
+      "publishedAt": "2026-12-11",
+      "fetchedAt": "2026-12-14T02:06:16.495069+00:00",
+      "source": "Securities Board of Nepal (SEBON)",
+      "sourceUrl": "https://sebon.gov.np/news/प्राथमिक-पुँजी-बजारमा-बजारमुखी-मूल्य-प्रणालीमा-आधारित-सार्वजनिक-निष्काशन-व्यवस्थापन-तथा-सञ्चालनका-लागि-नीति-सार्वजनिक-गरिएको-सम्बन्धमा।-मिति-२०८३।०८।२५"
+    },
+    {
+      "id": "2026-12-08-announcement_new-market-new-sourced-market-announcement",
+      "kind": "announcement_new",
+      "severity": "info",
+      "title": "New sourced market announcement",
       "message": "नेपालमा एक्सचेन्ज ट्रेडेड फण्ड (इटिएफ) नियमनसम्बन्धी अवधारणापत्र, २०८३ तयार ।",
       "marketAsOf": "2026-12-08",
       "publishedAt": "2026-12-08",
-      "fetchedAt": "2026-12-11T03:42:46.383047+00:00",
+      "fetchedAt": "2026-12-14T02:06:16.495069+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/नेपालमा-एक्सचेन्ज-ट्रेडेड-फण्ड-इटिएफ-नियमनसम्बन्धी-अवधारणापत्र-२०८३-तयार-।"
     },
