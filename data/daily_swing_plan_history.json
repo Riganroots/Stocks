@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:59:38.664566+00:00",
+  "generatedAt": "2026-12-17T16:47:23.922933+00:00",
   "ruleVersion": "support-pullback-v0.1.0",
   "entries": [
     {
@@ -1004,6 +1004,105 @@
           "stop": 1233.09,
           "target1": 1434.23,
           "target2": 1514.68
+        }
+      ]
+    },
+    {
+      "marketAsOf": "2026-12-17",
+      "generatedAt": "2026-12-17T16:47:23.922933+00:00",
+      "ruleVersion": "support-pullback-v0.1.0",
+      "candidateSymbols": [
+        "HDL",
+        "UPPER",
+        "API",
+        "RHPL",
+        "SPDL",
+        "MBJC",
+        "SHIVM",
+        "SCB",
+        "NABIL"
+      ],
+      "candidates": [
+        {
+          "symbol": "HDL",
+          "close": 1298.0,
+          "entryLow": 1290.0,
+          "entryHigh": 1303.79,
+          "stop": 1272.64,
+          "target1": 1333.26,
+          "target2": 1357.51
+        },
+        {
+          "symbol": "UPPER",
+          "close": 186.2,
+          "entryLow": 185.0,
+          "entryHigh": 187.19,
+          "stop": 182.04,
+          "target1": 192.18,
+          "target2": 196.23
+        },
+        {
+          "symbol": "API",
+          "close": 311.7,
+          "entryLow": 309.0,
+          "entryHigh": 313.05,
+          "stop": 304.96,
+          "target1": 320.12,
+          "target2": 326.19
+        },
+        {
+          "symbol": "RHPL",
+          "close": 159.0,
+          "entryLow": 157.0,
+          "entryHigh": 160.0,
+          "stop": 153.99,
+          "target1": 165.27,
+          "target2": 169.78
+        },
+        {
+          "symbol": "SPDL",
+          "close": 340.0,
+          "entryLow": 335.02,
+          "entryHigh": 342.49,
+          "stop": 327.55,
+          "target1": 355.56,
+          "target2": 366.77
+        },
+        {
+          "symbol": "MBJC",
+          "close": 329.0,
+          "entryLow": 325.35,
+          "entryHigh": 330.82,
+          "stop": 319.88,
+          "target1": 340.41,
+          "target2": 348.62
+        },
+        {
+          "symbol": "SHIVM",
+          "close": 647.2,
+          "entryLow": 639.04,
+          "entryHigh": 651.28,
+          "stop": 625.92,
+          "target1": 674.02,
+          "target2": 693.26
+        },
+        {
+          "symbol": "SCB",
+          "close": 640.2,
+          "entryLow": 634.64,
+          "entryHigh": 642.98,
+          "stop": 605.22,
+          "target1": 689.2,
+          "target2": 722.79
+        },
+        {
+          "symbol": "NABIL",
+          "close": 551.0,
+          "entryLow": 545.92,
+          "entryHigh": 553.54,
+          "stop": 520.46,
+          "target1": 593.63,
+          "target2": 622.9
         }
       ]
     }
