@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:28:56.165202+00:00",
+  "generatedAt": "2026-12-24T17:23:36.557948+00:00",
   "marketAsOf": "2026-12-17",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-12-08",
-  "dataAgeCalendarDays": 6,
+  "dataAgeCalendarDays": 7,
   "headline": "9 Daily Plan candidates · 7 new/change alerts · 3 warnings",
   "summary": {
     "total": 24,
@@ -21,9 +21,9 @@
       "kind": "data_stale",
       "severity": "danger",
       "title": "Market data may be stale",
-      "message": "Latest stored market session is 2026-12-17, 6 calendar days old. Weekend/holiday context should be checked before acting.",
+      "message": "Latest stored market session is 2026-12-17, 7 calendar days old. Weekend/holiday context should be checked before acting.",
       "marketAsOf": "2026-12-17",
-      "ageCalendarDays": 6
+      "ageCalendarDays": 7
     },
     {
       "id": "2026-12-17-candidate_removed-CHCL-chcl-no-longer-matches-daily-plan",
@@ -60,7 +60,7 @@
       "message": "कानून व्यवसायी तथा न्याय क्षेत्रका सरोकारवालाहरूका लागि पूँजी बजारसम्बन्धी प्रशिक्षण तथा अन्तरक्रिया कार्यक्रम सम्पन्न",
       "marketAsOf": "2026-12-17",
       "publishedAt": "2026-12-21",
-      "fetchedAt": "2026-12-23T17:28:53.510941+00:00",
+      "fetchedAt": "2026-12-24T17:23:33.956939+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/कानून-व्यवसायी-तथा-न्याय-क्षेत्रका-सरोकारवालाहरूका-लागि-पूँजी-बजारसम्बन्धी-प्रशिक्षण-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न"
     },
@@ -72,7 +72,7 @@
       "message": "बोर्ड तथा नेप्से उच्च पदाधिकारीबीच नेपाल स्टक एक्सचेञ्जको संस्थागत, बजार संरचना तथा प्रविधिगत आधुनिकीकरणका लागि सुधार नीति तथा कार्यढाँचा उपर छलफल ।",
       "marketAsOf": "2026-12-17",
       "publishedAt": "2026-12-17",
-      "fetchedAt": "2026-12-23T17:28:53.510941+00:00",
+      "fetchedAt": "2026-12-24T17:23:33.956939+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/बोर्ड-तथा-नेप्से-उच्च-पदाधिकारीबीच-नेपाल-स्टक-एक्सचेञ्जको-संस्थागत-बजार-संरचना-तथा-प्रविधिगत-आधुनिकीकरणका-लागि-सुधार-नीति-तथा-कार्यढाँचा-उपर-छलफल-।"
     },
@@ -84,7 +84,7 @@
       "message": "प्राथमिक पुँजी बजारमा बजारमुखी मूल्य प्रणालीमा आधारित सार्वजनिक निष्काशन व्यवस्थापन तथा सञ्चालनका लागि नीति सार्वजनिक गरिएको सम्बन्धमा।(मिति २०८३।०८।२५)",
       "marketAsOf": "2026-12-17",
       "publishedAt": "2026-12-11",
-      "fetchedAt": "2026-12-23T17:28:53.510941+00:00",
+      "fetchedAt": "2026-12-24T17:23:33.956939+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/प्राथमिक-पुँजी-बजारमा-बजारमुखी-मूल्य-प्रणालीमा-आधारित-सार्वजनिक-निष्काशन-व्यवस्थापन-तथा-सञ्चालनका-लागि-नीति-सार्वजनिक-गरिएको-सम्बन्धमा।-मिति-२०८३।०८।२५"
     },

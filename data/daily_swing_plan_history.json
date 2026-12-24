@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:28:53.354313+00:00",
+  "generatedAt": "2026-12-24T17:23:33.829652+00:00",
   "ruleVersion": "support-pullback-v0.1.0",
   "entries": [
     {
@@ -1009,7 +1009,7 @@
     },
     {
       "marketAsOf": "2026-12-17",
-      "generatedAt": "2026-12-23T17:28:53.354313+00:00",
+      "generatedAt": "2026-12-24T17:23:33.829652+00:00",
       "ruleVersion": "support-pullback-v0.1.0",
       "candidateSymbols": [
         "HDL",
