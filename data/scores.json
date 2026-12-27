@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:23:33.556719+00:00",
+  "generatedAt": "2026-12-27T17:02:44.647487+00:00",
   "modelVersion": "v0.1.0",
   "scores": {
     "ADBL": {
@@ -17,11 +17,11 @@
       },
       "derived": {
         "roeProxy": 6.88,
-        "pe": 22.22,
-        "pb": 1.53
+        "pe": 22.47,
+        "pb": 1.55
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -34,8 +34,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 22.22,
-            "pb": 1.53
+            "pe": 22.47,
+            "pb": 1.55
           },
           "points": 18,
           "max": 25,
@@ -44,10 +44,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 60.26,
-            "sma20": 353.54,
-            "sma50": 337.03,
-            "close": 358.0
+            "rsi14": 62.13,
+            "sma20": 357.03,
+            "sma50": 340.92,
+            "close": 362.0
           },
           "points": 20,
           "max": 20,
@@ -56,7 +56,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 228696.8
+            "avgVolume20": 250203.4
           },
           "points": 10,
           "max": 10,
@@ -66,8 +66,8 @@
           "metric": "Risk",
           "value": {
             "eps": 16.11,
-            "pe": 22.22,
-            "pb": 1.53
+            "pe": 22.47,
+            "pb": 1.55
           },
           "points": 10,
           "max": 10,
@@ -90,11 +90,11 @@
       },
       "derived": {
         "roeProxy": 12.6,
-        "pe": 20.7,
+        "pe": 20.68,
         "pb": 2.61
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -107,7 +107,7 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 20.7,
+            "pe": 20.68,
             "pb": 2.61
           },
           "points": 20,
@@ -117,10 +117,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 33.52,
-            "sma20": 317.95,
-            "sma50": 329.94,
-            "close": 311.7
+            "rsi14": 35.21,
+            "sma20": 315.06,
+            "sma50": 328.11,
+            "close": 311.5
           },
           "points": 2,
           "max": 20,
@@ -129,7 +129,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 143158.4
+            "avgVolume20": 114387.8
           },
           "points": 10,
           "max": 10,
@@ -139,7 +139,7 @@
           "metric": "Risk",
           "value": {
             "eps": 15.06,
-            "pe": 20.7,
+            "pe": 20.68,
             "pb": 2.61
           },
           "points": 10,
@@ -152,22 +152,22 @@
       "symbol": "CHCL",
       "status": "scored",
       "label": "Neutral",
-      "score": 62,
+      "score": 56,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 18,
         "valuation": 12,
-        "technical": 16,
+        "technical": 10,
         "liquidity": 6,
         "risk": 10
       },
       "derived": {
         "roeProxy": 6.13,
-        "pe": 44.26,
-        "pb": 2.71
+        "pe": 43.87,
+        "pb": 2.69
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -180,8 +180,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 44.26,
-            "pb": 2.71
+            "pe": 43.87,
+            "pb": 2.69
           },
           "points": 12,
           "max": 25,
@@ -190,19 +190,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 51.25,
-            "sma20": 331.67,
-            "sma50": 335.83,
-            "close": 335.9
+            "rsi14": 46.97,
+            "sma20": 332.14,
+            "sma50": 334.39,
+            "close": 333.0
           },
-          "points": 16,
+          "points": 10,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 28630.0
+            "avgVolume20": 25578.0
           },
           "points": 6,
           "max": 10,
@@ -212,8 +212,8 @@
           "metric": "Risk",
           "value": {
             "eps": 7.59,
-            "pe": 44.26,
-            "pb": 2.71
+            "pe": 43.87,
+            "pb": 2.69
           },
           "points": 10,
           "max": 10,
@@ -225,22 +225,22 @@
       "symbol": "GBIME",
       "status": "scored",
       "label": "Watch",
-      "score": 78,
+      "score": 73,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 18,
         "valuation": 20,
-        "technical": 20,
+        "technical": 16,
         "liquidity": 10,
-        "risk": 10
+        "risk": 9
       },
       "derived": {
         "roeProxy": 8.73,
-        "pe": 17.95,
-        "pb": 1.57
+        "pe": 18.91,
+        "pb": 1.65
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -253,8 +253,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 17.95,
-            "pb": 1.57
+            "pe": 18.91,
+            "pb": 1.65
           },
           "points": 20,
           "max": 25,
@@ -263,19 +263,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 59.95,
-            "sma20": 281.31,
-            "sma50": 264.67,
-            "close": 282.0
+            "rsi14": 75.71,
+            "sma20": 283.42,
+            "sma50": 268.32,
+            "close": 297.0
           },
-          "points": 20,
+          "points": 16,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 450496.55
+            "avgVolume20": 385052.75
           },
           "points": 10,
           "max": 10,
@@ -285,10 +285,10 @@
           "metric": "Risk",
           "value": {
             "eps": 15.71,
-            "pe": 17.95,
-            "pb": 1.57
+            "pe": 18.91,
+            "pb": 1.65
           },
-          "points": 10,
+          "points": 9,
           "max": 10,
           "explanation": "Penalty bucket for loss-making, extreme valuation, low liquidity or extreme RSI."
         }
@@ -309,11 +309,11 @@
       },
       "derived": {
         "roeProxy": 23.13,
-        "pe": 39.68,
-        "pb": 9.18
+        "pe": 39.83,
+        "pb": 9.21
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -326,8 +326,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 39.68,
-            "pb": 9.18
+            "pe": 39.83,
+            "pb": 9.21
           },
           "points": 6,
           "max": 25,
@@ -336,10 +336,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 44.22,
-            "sma20": 1324.24,
-            "sma50": 1310.8,
-            "close": 1298.0
+            "rsi14": 46.62,
+            "sma20": 1316.95,
+            "sma50": 1310.48,
+            "close": 1303.0
           },
           "points": 8,
           "max": 20,
@@ -348,7 +348,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 65020.9
+            "avgVolume20": 55453.2
           },
           "points": 8,
           "max": 10,
@@ -358,8 +358,8 @@
           "metric": "Risk",
           "value": {
             "eps": 32.71,
-            "pe": 39.68,
-            "pb": 9.18
+            "pe": 39.83,
+            "pb": 9.21
           },
           "points": 8,
           "max": 10,
@@ -371,22 +371,22 @@
       "symbol": "KAHL",
       "status": "scored",
       "label": "Caution",
-      "score": 29,
+      "score": 31,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 9,
         "valuation": 6,
-        "technical": 2,
+        "technical": 4,
         "liquidity": 4,
         "risk": 8
       },
       "derived": {
         "roeProxy": 3.68,
-        "pe": 105.87,
-        "pb": 3.9
+        "pe": 107.63,
+        "pb": 3.96
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -399,8 +399,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 105.87,
-            "pb": 3.9
+            "pe": 107.63,
+            "pb": 3.96
           },
           "points": 6,
           "max": 25,
@@ -409,19 +409,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 38.71,
-            "sma20": 409.28,
-            "sma50": 429.58,
-            "close": 397.0
+            "rsi14": 44.33,
+            "sma20": 405.71,
+            "sma50": 424.33,
+            "close": 403.6
           },
-          "points": 2,
+          "points": 4,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 14937.45
+            "avgVolume20": 17713.05
           },
           "points": 4,
           "max": 10,
@@ -431,8 +431,8 @@
           "metric": "Risk",
           "value": {
             "eps": 3.75,
-            "pe": 105.87,
-            "pb": 3.9
+            "pe": 107.63,
+            "pb": 3.96
           },
           "points": 8,
           "max": 10,
@@ -444,22 +444,22 @@
       "symbol": "KBL",
       "status": "scored",
       "label": "Research",
-      "score": 94,
+      "score": 100,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 35,
         "valuation": 25,
-        "technical": 14,
+        "technical": 20,
         "liquidity": 10,
         "risk": 10
       },
       "derived": {
         "roeProxy": 16.49,
-        "pe": 8.32,
-        "pb": 1.37
+        "pe": 8.55,
+        "pb": 1.41
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -472,8 +472,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 8.32,
-            "pb": 1.37
+            "pe": 8.55,
+            "pb": 1.41
           },
           "points": 25,
           "max": 25,
@@ -482,19 +482,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 50.83,
-            "sma20": 235.37,
-            "sma50": 233.15,
-            "close": 234.5
+            "rsi14": 63.57,
+            "sma20": 235.47,
+            "sma50": 234.07,
+            "close": 240.8
           },
-          "points": 14,
+          "points": 20,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 371757.1
+            "avgVolume20": 308720.7
           },
           "points": 10,
           "max": 10,
@@ -504,8 +504,8 @@
           "metric": "Risk",
           "value": {
             "eps": 28.17,
-            "pe": 8.32,
-            "pb": 1.37
+            "pe": 8.55,
+            "pb": 1.41
           },
           "points": 10,
           "max": 10,
@@ -528,11 +528,11 @@
       },
       "derived": {
         "roeProxy": 2.94,
-        "pe": 116.25,
-        "pb": 3.42
+        "pe": 115.9,
+        "pb": 3.41
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -545,8 +545,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 116.25,
-            "pb": 3.42
+            "pe": 115.9,
+            "pb": 3.41
           },
           "points": 6,
           "max": 25,
@@ -555,10 +555,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 48.89,
-            "sma20": 333.03,
-            "sma50": 322.25,
-            "close": 329.0
+            "rsi14": 47.3,
+            "sma20": 332.84,
+            "sma50": 324.97,
+            "close": 328.0
           },
           "points": 14,
           "max": 20,
@@ -567,7 +567,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 70220.65
+            "avgVolume20": 62347.75
           },
           "points": 8,
           "max": 10,
@@ -577,8 +577,8 @@
           "metric": "Risk",
           "value": {
             "eps": 2.83,
-            "pe": 116.25,
-            "pb": 3.42
+            "pe": 115.9,
+            "pb": 3.41
           },
           "points": 8,
           "max": 10,
@@ -601,11 +601,11 @@
       },
       "derived": {
         "roeProxy": 2.56,
-        "pe": 163.99,
-        "pb": 4.19
+        "pe": 162.78,
+        "pb": 4.16
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -618,8 +618,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 163.99,
-            "pb": 4.19
+            "pe": 162.78,
+            "pb": 4.16
           },
           "points": 4,
           "max": 25,
@@ -628,10 +628,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 44.33,
-            "sma20": 264.54,
-            "sma50": 260.52,
-            "close": 259.1
+            "rsi14": 42.41,
+            "sma20": 262.88,
+            "sma50": 260.92,
+            "close": 257.2
           },
           "points": 8,
           "max": 20,
@@ -640,7 +640,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 9485.7
+            "avgVolume20": 9802.2
           },
           "points": 4,
           "max": 10,
@@ -650,8 +650,8 @@
           "metric": "Risk",
           "value": {
             "eps": 1.58,
-            "pe": 163.99,
-            "pb": 4.19
+            "pe": 162.78,
+            "pb": 4.16
           },
           "points": 8,
           "max": 10,
@@ -663,22 +663,22 @@
       "symbol": "NABIL",
       "status": "scored",
       "label": "Watch",
-      "score": 72,
+      "score": 78,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 26,
         "valuation": 16,
-        "technical": 14,
+        "technical": 20,
         "liquidity": 6,
         "risk": 10
       },
       "derived": {
         "roeProxy": 11.24,
-        "pe": 20.4,
-        "pb": 2.29
+        "pe": 20.55,
+        "pb": 2.31
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -691,8 +691,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 20.4,
-            "pb": 2.29
+            "pe": 20.55,
+            "pb": 2.31
           },
           "points": 16,
           "max": 25,
@@ -701,19 +701,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 49.01,
-            "sma20": 553.19,
-            "sma50": 548.13,
-            "close": 551.0
+            "rsi14": 56.82,
+            "sma20": 553.31,
+            "sma50": 547.68,
+            "close": 555.0
           },
-          "points": 14,
+          "points": 20,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 46129.25
+            "avgVolume20": 44554.75
           },
           "points": 6,
           "max": 10,
@@ -723,8 +723,8 @@
           "metric": "Risk",
           "value": {
             "eps": 27.01,
-            "pe": 20.4,
-            "pb": 2.29
+            "pe": 20.55,
+            "pb": 2.31
           },
           "points": 10,
           "max": 10,
@@ -757,11 +757,11 @@
       },
       "derived": {
         "roeProxy": 2.89,
-        "pe": 195.88,
-        "pb": 5.66
+        "pe": 195.05,
+        "pb": 5.63
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -774,8 +774,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 195.88,
-            "pb": 5.66
+            "pe": 195.05,
+            "pb": 5.63
           },
           "points": 4,
           "max": 25,
@@ -784,10 +784,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 38.58,
-            "sma20": 719.0,
-            "sma50": 728.05,
-            "close": 713.0
+            "rsi14": 39.47,
+            "sma20": 716.32,
+            "sma50": 726.09,
+            "close": 710.0
           },
           "points": 2,
           "max": 20,
@@ -796,7 +796,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 15748.95
+            "avgVolume20": 15685.75
           },
           "points": 4,
           "max": 10,
@@ -806,8 +806,8 @@
           "metric": "Risk",
           "value": {
             "eps": 3.64,
-            "pe": 195.88,
-            "pb": 5.66
+            "pe": 195.05,
+            "pb": 5.63
           },
           "points": 8,
           "max": 10,
@@ -831,10 +831,10 @@
       "derived": {
         "roeProxy": -53.13,
         "pe": null,
-        "pb": 7.23
+        "pb": 7.12
       },
       "fundamentalPeriod": "FY 082-083 Q3",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -848,7 +848,7 @@
           "metric": "Valuation",
           "value": {
             "pe": null,
-            "pb": 7.23
+            "pb": 7.12
           },
           "points": 0,
           "max": 25,
@@ -857,10 +857,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 37.89,
-            "sma20": 812.65,
-            "sma50": 815.42,
-            "close": 790.0
+            "rsi14": 33.87,
+            "sma20": 803.36,
+            "sma50": 812.92,
+            "close": 777.0
           },
           "points": 2,
           "max": 20,
@@ -869,7 +869,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 13339.55
+            "avgVolume20": 13506.65
           },
           "points": 4,
           "max": 10,
@@ -880,7 +880,7 @@
           "value": {
             "eps": -58.02,
             "pe": null,
-            "pb": 7.23
+            "pb": 7.12
           },
           "points": 1,
           "max": 10,
@@ -892,11 +892,11 @@
       "symbol": "OMPL",
       "status": "scored",
       "label": "Caution",
-      "score": 8,
+      "score": 6,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 0,
-        "valuation": 6,
+        "valuation": 4,
         "technical": 0,
         "liquidity": 2,
         "risk": 0
@@ -904,10 +904,10 @@
       "derived": {
         "roeProxy": -6.42,
         "pe": null,
-        "pb": 5.97
+        "pb": 6.07
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -921,19 +921,19 @@
           "metric": "Valuation",
           "value": {
             "pe": null,
-            "pb": 5.97
+            "pb": 6.07
           },
-          "points": 6,
+          "points": 4,
           "max": 25,
           "explanation": "Sector-relative P/E and P/B bands."
         },
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 20.29,
-            "sma20": 640.05,
-            "sma50": 746.48,
-            "close": 585.0
+            "rsi14": 29.59,
+            "sma20": 621.04,
+            "sma50": 725.48,
+            "close": 595.0
           },
           "points": 0,
           "max": 20,
@@ -942,7 +942,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 4063.8
+            "avgVolume20": 3264.75
           },
           "points": 2,
           "max": 10,
@@ -953,7 +953,7 @@
           "value": {
             "eps": -6.29,
             "pe": null,
-            "pb": 5.97
+            "pb": 6.07
           },
           "points": 0,
           "max": 10,
@@ -987,10 +987,10 @@
       "derived": {
         "roeProxy": -2.31,
         "pe": null,
-        "pb": 2.62
+        "pb": 2.59
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1004,7 +1004,7 @@
           "metric": "Valuation",
           "value": {
             "pe": null,
-            "pb": 2.62
+            "pb": 2.59
           },
           "points": 9,
           "max": 25,
@@ -1013,10 +1013,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 37.37,
-            "sma20": 252.56,
-            "sma50": 257.22,
-            "close": 245.0
+            "rsi14": 35.01,
+            "sma20": 249.83,
+            "sma50": 255.64,
+            "close": 242.2
           },
           "points": 2,
           "max": 20,
@@ -1025,7 +1025,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 17317.15
+            "avgVolume20": 15000.9
           },
           "points": 4,
           "max": 10,
@@ -1036,7 +1036,7 @@
           "value": {
             "eps": -2.16,
             "pe": null,
-            "pb": 2.62
+            "pb": 2.59
           },
           "points": 3,
           "max": 10,
@@ -1060,10 +1060,10 @@
       "derived": {
         "roeProxy": -31.53,
         "pe": null,
-        "pb": 2.37
+        "pb": 2.34
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1077,7 +1077,7 @@
           "metric": "Valuation",
           "value": {
             "pe": null,
-            "pb": 2.37
+            "pb": 2.34
           },
           "points": 11,
           "max": 25,
@@ -1086,10 +1086,10 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 35.69,
-            "sma20": 161.37,
-            "sma50": 164.71,
-            "close": 159.0
+            "rsi14": 30.64,
+            "sma20": 159.95,
+            "sma50": 163.77,
+            "close": 157.0
           },
           "points": 2,
           "max": 20,
@@ -1098,7 +1098,7 @@
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 34048.65
+            "avgVolume20": 31729.95
           },
           "points": 6,
           "max": 10,
@@ -1109,7 +1109,7 @@
           "value": {
             "eps": -21.13,
             "pe": null,
-            "pb": 2.37
+            "pb": 2.34
           },
           "points": 3,
           "max": 10,
@@ -1121,22 +1121,22 @@
       "symbol": "SAIL",
       "status": "scored",
       "label": "Caution",
-      "score": 22,
+      "score": 25,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 9,
         "valuation": 4,
-        "technical": 0,
+        "technical": 2,
         "liquidity": 4,
-        "risk": 5
+        "risk": 6
       },
       "derived": {
         "roeProxy": 1.01,
-        "pe": 702.75,
-        "pb": 7.08
+        "pe": 718.35,
+        "pb": 7.23
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1149,8 +1149,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 702.75,
-            "pb": 7.08
+            "pe": 718.35,
+            "pb": 7.23
           },
           "points": 4,
           "max": 25,
@@ -1159,19 +1159,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 24.99,
-            "sma20": 837.35,
-            "sma50": 890.08,
-            "close": 766.0
+            "rsi14": 36.21,
+            "sma20": 820.21,
+            "sma50": 875.66,
+            "close": 783.0
           },
-          "points": 0,
+          "points": 2,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 9347.65
+            "avgVolume20": 11192.95
           },
           "points": 4,
           "max": 10,
@@ -1181,10 +1181,10 @@
           "metric": "Risk",
           "value": {
             "eps": 1.09,
-            "pe": 702.75,
-            "pb": 7.08
+            "pe": 718.35,
+            "pb": 7.23
           },
-          "points": 5,
+          "points": 6,
           "max": 10,
           "explanation": "Penalty bucket for loss-making, extreme valuation, low liquidity or extreme RSI."
         }
@@ -1194,22 +1194,22 @@
       "symbol": "SCB",
       "status": "scored",
       "label": "Neutral",
-      "score": 62,
+      "score": 68,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 31,
         "valuation": 13,
-        "technical": 2,
-        "liquidity": 6,
+        "technical": 10,
+        "liquidity": 4,
         "risk": 10
       },
       "derived": {
         "roeProxy": 12.57,
-        "pe": 22.56,
-        "pb": 2.84
+        "pe": 22.83,
+        "pb": 2.87
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1222,8 +1222,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 22.56,
-            "pb": 2.84
+            "pe": 22.83,
+            "pb": 2.87
           },
           "points": 13,
           "max": 25,
@@ -1232,21 +1232,21 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 36.13,
-            "sma20": 653.42,
-            "sma50": 663.34,
-            "close": 640.2
+            "rsi14": 46.77,
+            "sma20": 645.61,
+            "sma50": 662.04,
+            "close": 648.0
           },
-          "points": 2,
+          "points": 10,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 23297.4
+            "avgVolume20": 18293.95
           },
-          "points": 6,
+          "points": 4,
           "max": 10,
           "explanation": "20-session average trading volume."
         },
@@ -1254,8 +1254,8 @@
           "metric": "Risk",
           "value": {
             "eps": 28.38,
-            "pe": 22.56,
-            "pb": 2.84
+            "pe": 22.83,
+            "pb": 2.87
           },
           "points": 10,
           "max": 10,
@@ -1267,22 +1267,22 @@
       "symbol": "SHIVM",
       "status": "scored",
       "label": "Caution",
-      "score": 52,
+      "score": 47,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 18,
         "valuation": 12,
-        "technical": 2,
-        "liquidity": 10,
-        "risk": 10
+        "technical": 0,
+        "liquidity": 8,
+        "risk": 9
       },
       "derived": {
         "roeProxy": 7.43,
-        "pe": 46.13,
-        "pb": 3.43
+        "pe": 41.27,
+        "pb": 3.07
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1295,8 +1295,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 46.13,
-            "pb": 3.43
+            "pe": 41.27,
+            "pb": 3.07
           },
           "points": 12,
           "max": 25,
@@ -1305,21 +1305,21 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 30.29,
-            "sma20": 663.1,
-            "sma50": 675.82,
-            "close": 647.2
+            "rsi14": 13.77,
+            "sma20": 652.75,
+            "sma50": 669.54,
+            "close": 579.0
           },
-          "points": 2,
+          "points": 0,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 100161.95
+            "avgVolume20": 95096.25
           },
-          "points": 10,
+          "points": 8,
           "max": 10,
           "explanation": "20-session average trading volume."
         },
@@ -1327,10 +1327,10 @@
           "metric": "Risk",
           "value": {
             "eps": 14.03,
-            "pe": 46.13,
-            "pb": 3.43
+            "pe": 41.27,
+            "pb": 3.07
           },
-          "points": 10,
+          "points": 9,
           "max": 10,
           "explanation": "Penalty bucket for loss-making, extreme valuation, low liquidity or extreme RSI."
         }
@@ -1340,22 +1340,22 @@
       "symbol": "SPDL",
       "status": "scored",
       "label": "Caution",
-      "score": 52,
+      "score": 48,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 18,
         "valuation": 12,
-        "technical": 6,
+        "technical": 2,
         "liquidity": 6,
         "risk": 10
       },
       "derived": {
         "roeProxy": 5.54,
-        "pe": 56.2,
-        "pb": 3.11
+        "pe": 55.64,
+        "pb": 3.08
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1368,8 +1368,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 56.2,
-            "pb": 3.11
+            "pe": 55.64,
+            "pb": 3.08
           },
           "points": 12,
           "max": 25,
@@ -1378,19 +1378,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 35.78,
-            "sma20": 354.09,
-            "sma50": 352.97,
-            "close": 340.0
+            "rsi14": 33.92,
+            "sma20": 349.98,
+            "sma50": 352.02,
+            "close": 336.6
           },
-          "points": 6,
+          "points": 2,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 46944.9
+            "avgVolume20": 37824.85
           },
           "points": 6,
           "max": 10,
@@ -1400,8 +1400,8 @@
           "metric": "Risk",
           "value": {
             "eps": 6.05,
-            "pe": 56.2,
-            "pb": 3.11
+            "pe": 55.64,
+            "pb": 3.08
           },
           "points": 10,
           "max": 10,
@@ -1413,22 +1413,22 @@
       "symbol": "UPPER",
       "status": "scored",
       "label": "Caution",
-      "score": 52,
+      "score": 54,
       "modelVersion": "v0.1.0",
       "components": {
         "fundamental": 25,
         "valuation": 7,
-        "technical": 2,
+        "technical": 4,
         "liquidity": 8,
         "risk": 10
       },
       "derived": {
         "roeProxy": 9.82,
-        "pe": 42.61,
-        "pb": 4.19
+        "pe": 42.75,
+        "pb": 4.2
       },
       "fundamentalPeriod": "FY 082-083 Q4",
-      "technicalAsOf": "2026-12-17",
+      "technicalAsOf": "2026-12-23",
       "missing": [],
       "evidence": [
         {
@@ -1441,8 +1441,8 @@
         {
           "metric": "Valuation",
           "value": {
-            "pe": 42.61,
-            "pb": 4.19
+            "pe": 42.75,
+            "pb": 4.2
           },
           "points": 7,
           "max": 25,
@@ -1451,19 +1451,19 @@
         {
           "metric": "Technical",
           "value": {
-            "rsi14": 36.58,
-            "sma20": 189.02,
-            "sma50": 190.84,
-            "close": 186.2
+            "rsi14": 41.46,
+            "sma20": 188.15,
+            "sma50": 190.47,
+            "close": 186.8
           },
-          "points": 2,
+          "points": 4,
           "max": 20,
           "explanation": "Trend position plus RSI range."
         },
         {
           "metric": "Liquidity",
           "value": {
-            "avgVolume20": 60158.5
+            "avgVolume20": 55867.05
           },
           "points": 8,
           "max": 10,
@@ -1473,8 +1473,8 @@
           "metric": "Risk",
           "value": {
             "eps": 4.37,
-            "pe": 42.61,
-            "pb": 4.19
+            "pe": 42.75,
+            "pb": 4.2
           },
           "points": 10,
           "max": 10,

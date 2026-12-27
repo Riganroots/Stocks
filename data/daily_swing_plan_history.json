@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:23:33.829652+00:00",
+  "generatedAt": "2026-12-27T17:02:45.108519+00:00",
   "ruleVersion": "support-pullback-v0.1.0",
   "entries": [
     {
@@ -1103,6 +1103,85 @@
           "stop": 520.46,
           "target1": 593.63,
           "target2": 622.9
+        }
+      ]
+    },
+    {
+      "marketAsOf": "2026-12-23",
+      "generatedAt": "2026-12-27T17:02:45.108519+00:00",
+      "ruleVersion": "support-pullback-v0.1.0",
+      "candidateSymbols": [
+        "RHPL",
+        "HDL",
+        "API",
+        "MBJC",
+        "SPDL",
+        "UPPER",
+        "CHCL"
+      ],
+      "candidates": [
+        {
+          "symbol": "RHPL",
+          "close": 157.0,
+          "entryLow": 156.0,
+          "entryHigh": 157.87,
+          "stop": 153.39,
+          "target1": 162.25,
+          "target2": 165.8
+        },
+        {
+          "symbol": "HDL",
+          "close": 1303.0,
+          "entryLow": 1293.32,
+          "entryHigh": 1307.84,
+          "stop": 1278.8,
+          "target1": 1333.25,
+          "target2": 1355.03
+        },
+        {
+          "symbol": "API",
+          "close": 311.5,
+          "entryLow": 308.93,
+          "entryHigh": 312.79,
+          "stop": 305.06,
+          "target1": 319.55,
+          "target2": 325.34
+        },
+        {
+          "symbol": "MBJC",
+          "close": 328.0,
+          "entryLow": 324.7,
+          "entryHigh": 329.65,
+          "stop": 319.75,
+          "target1": 338.31,
+          "target2": 345.74
+        },
+        {
+          "symbol": "SPDL",
+          "close": 336.6,
+          "entryLow": 332.21,
+          "entryHigh": 338.8,
+          "stop": 325.61,
+          "target1": 350.33,
+          "target2": 360.22
+        },
+        {
+          "symbol": "UPPER",
+          "close": 186.8,
+          "entryLow": 184.99,
+          "entryHigh": 187.71,
+          "stop": 182.28,
+          "target1": 192.46,
+          "target2": 196.53
+        },
+        {
+          "symbol": "CHCL",
+          "close": 333.0,
+          "entryLow": 328.7,
+          "entryHigh": 334.55,
+          "stop": 323.54,
+          "target1": 343.75,
+          "target2": 351.83
         }
       ]
     }
