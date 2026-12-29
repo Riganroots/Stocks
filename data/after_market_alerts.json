@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T20:58:32.602952+00:00",
+  "generatedAt": "2026-12-29T18:13:00.174753+00:00",
   "marketAsOf": "2026-12-23",
   "modelVersion": "after-market-alerts-v0.2.0",
   "previousMarketAsOf": "2026-12-17",
-  "dataAgeCalendarDays": 5,
+  "dataAgeCalendarDays": 6,
   "headline": "7 Daily Plan candidates · 5 new/change alerts · 4 warnings",
   "summary": {
     "total": 19,
@@ -21,9 +21,9 @@
       "kind": "data_stale",
       "severity": "danger",
       "title": "Market data may be stale",
-      "message": "Latest stored market session is 2026-12-23, 5 calendar days old. Weekend/holiday context should be checked before acting.",
+      "message": "Latest stored market session is 2026-12-23, 6 calendar days old. Weekend/holiday context should be checked before acting.",
       "marketAsOf": "2026-12-23",
-      "ageCalendarDays": 5
+      "ageCalendarDays": 6
     },
     {
       "id": "2026-12-23-candidate_removed-NABIL-nabil-no-longer-matches-daily-plan",
@@ -73,7 +73,7 @@
       "message": "कानून व्यवसायी तथा न्याय क्षेत्रका सरोकारवालाहरूका लागि पूँजी बजारसम्बन्धी प्रशिक्षण तथा अन्तरक्रिया कार्यक्रम सम्पन्न",
       "marketAsOf": "2026-12-23",
       "publishedAt": "2026-12-21",
-      "fetchedAt": "2026-12-28T20:58:28.853129+00:00",
+      "fetchedAt": "2026-12-29T18:12:56.999909+00:00",
       "source": "Securities Board of Nepal (SEBON)",
       "sourceUrl": "https://sebon.gov.np/news/कानून-व्यवसायी-तथा-न्याय-क्षेत्रका-सरोकारवालाहरूका-लागि-पूँजी-बजारसम्बन्धी-प्रशिक्षण-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न"
     },
